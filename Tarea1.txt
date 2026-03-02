@@ -1,0 +1,31 @@
+tarea 1 - Ejemplos de software
+	Buscar 1 ejemplo de buen software, el nombre o una imagen
+		Decidir qué tiene de bueno
+
+		Windows 10, solucionó los problemas de su versión previa juntando lo rescatable de su versión previa junto lo mejor del Windows 7.
+			1 minuto
+
+	Buscar 1 ejemplo de mal software, el nombre o una imagen
+		Decidir qué tiene de malo
+
+		Windows 8, intentó adaptar a los PC a un sistema operativo orientado a tablets o móviles, tuvo varios errores de lanzamiento.
+			1 minuto
+		
+tarea 2 - usar git
+	- Instalar el cliente git - 1 minuto
+	- Darse de alta en github - 1 minuto
+	- Generar una clave ssh para git - 2 minutos
+	- Meter la clave pública en github - 2 minutos
+	- Usar la clave privada para ssh-agent - 2 minutos
+
+tarea 3
+	Valiéndose de IA, a partir de un .csv obtener una hoja de firmas .pdf (cualquier lenguaje, lo más fácil parece python)
+		- leer el .csv 
+		- Escribir el encabezado
+		- Escribir los alumnos formato: Nombre, Apellidos, día 1, día 2 <- (o lunes y jueves)
+			- En grupos de 8
+			- Ordenados por nombre alfabéticamente
+			- Con tests unitarios
+	- poner el código bajo control de versiones
+
+	IA: Gemini - 15 min.
